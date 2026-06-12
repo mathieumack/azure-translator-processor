@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+
+name: azure-document-translator
+metadata:
+  template: azure-document-translator@1.0.0
+
+infra:
+  provider: bicep
+  path: ./infra
+
+services:
+  translator:
+    project: ./src/AzureTranslatorFunction
+    language: dotnet
+    host: function

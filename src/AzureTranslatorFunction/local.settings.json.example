@@ -1,0 +1,10 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "Translator__Endpoint": "https://<your-translator-name>.cognitiveservices.azure.com/",
+    "Translation__TargetLanguage": "de",
+    "Translation__StorageBlobEndpoint": "https://<your-storage-account>.blob.core.windows.net"
+  }
+}
